@@ -3,8 +3,8 @@
   "name": "OakcoderX/solopup-memory",
   "category": "memory",
   "description": {
-    "en": "Keeps source-linked project decisions and separate seven-day workspace notes for native DSH text sessions. Public preview.",
-    "zh": "为 DSH 原生文字会话保留可追溯的项目约定，并把七天工作区小记单独存放。公开预览版。"
+    "en": "Keeps source-linked project decisions and separate workspace notes across native DSH text sessions.",
+    "zh": "为 DSH 原生文字会话保留可追溯的项目约定，并单独保存工作区小记。"
   },
-  "tarball": "https://github.com/OakcoderX/solopup-memory/releases/download/v0.29.0-beta.2/solopup-memory-0.29.0-beta.2.tgz"
+  "tarball": "https://github.com/OakcoderX/solopup-memory/releases/download/v0.30.0/solopup-memory-0.30.0.tgz"
 }
